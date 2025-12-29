@@ -1,0 +1,37 @@
+<!-- 3. Write a javascript program to check whether a given number is positive , negative or zero. 
+Test Data : 15
+Expected Output :
+15 is a positive number -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="result"></h1>
+    Enter a number <input type="text" id="num">
+    <button  id="check"  onclick="check()">check</button>
+    
+    <script>
+  
+    let h1obj=document.getElementById("result")
+function check(){
+  let num = Number(document.getElementById("num").value)
+
+    if(num>0){
+        h1obj.innerHTML="num is positive";
+         }
+    else if(num === 0){
+         h1obj.innerHTML="num is zero";
+    } 
+    else{
+          h1obj.innerHTML="num is negative";
+    }
+ }
+    </script>
+</body>
+</html>

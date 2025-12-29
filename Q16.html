@@ -1,0 +1,28 @@
+<!-- 16. Write a javascript program to check whether a character is an alphabet, digit or special character. 
+Test Data :
+@
+Expected Output :
+This is a special character. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let ch = '@';
+
+if ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z')) {
+  console.log("This is an alphabet");
+} else if (ch >= '0' && ch <= '9') {
+  console.log("This is a digit");
+} else {
+  console.log("This is a special character");
+}
+
+    </script>
+</body>
+</html>

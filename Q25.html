@@ -1,0 +1,39 @@
+<!-- 25. Write a program in javascript which is a Menu-Driven Program to compute the area of the various geometrical shape. 
+Test Data :
+1
+5
+Expected Output :
+The area is : 78.500000 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let choice = 1;
+let value = 5;
+let area;
+
+switch (choice) {
+  case 1: // Circle
+    area = Math.PI * value * value;
+    console.log("The area is : " + area.toFixed(6));
+    break;
+  case 2: // Square
+    area = value * value;
+    console.log("The area is : " + area.toFixed(6));
+    break;
+  case 3: // Rectangle (assuming value = length, width = value)
+    area = value * value;
+    console.log("The area is : " + area.toFixed(6));
+    break;
+  default:
+    console.log("Invalid choice");
+}
+
+    </script>
+</body>
+</html>

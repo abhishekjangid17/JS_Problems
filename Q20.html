@@ -1,0 +1,47 @@
+<!-- 20. Write a program in javascript to accept a grade and declare the equivalent description : 
+
+Grade	Description
+E	Excellent
+V	Very Good
+G	Good
+A	Average
+F	Fail
+Test Data :
+Input the grade :A
+Expected Output :
+You have chosen : Average -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let grade = 'A';
+
+switch (grade) {
+  case 'E':
+    console.log("You have chosen : Excellent");
+    break;
+  case 'V':
+    console.log("You have chosen : Very Good");
+    break;
+  case 'G':
+    console.log("You have chosen : Good");
+    break;
+  case 'A':
+    console.log("You have chosen : Average");
+    break;
+  case 'F':
+    console.log("You have chosen : Fail");
+    break;
+  default:
+    console.log("Invalid grade");
+}
+
+    </script>
+</body>
+</html>

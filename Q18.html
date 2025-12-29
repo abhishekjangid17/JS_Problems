@@ -1,0 +1,29 @@
+<!-- 18. Write a javascript program to calculate profit and loss on a transaction. 
+Test Data :
+500 700
+Expected Output :
+You can booked your profit amount : 200 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let costPrice = 500;
+let sellingPrice = 700;
+
+if (sellingPrice > costPrice) {
+  console.log("You can booked your profit amount : " + (sellingPrice - costPrice));
+} else if (sellingPrice < costPrice) {
+  console.log("You can booked your loss amount : " + (costPrice - sellingPrice));
+} else {
+  console.log("No profit no loss");
+}
+
+    </script>
+</body>
+</html>

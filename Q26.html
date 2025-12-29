@@ -1,0 +1,40 @@
+<!-- 26. Write a program in javascript which is a Menu-Driven Program to perform a simple calculation. 
+Test Data :
+10
+2
+3
+Expected Output :
+The Multiplication of 10 and 2 is: 20 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a = 10;
+let b = 2;
+let choice = 3;
+
+switch (choice) {
+  case 1: // Addition
+    console.log("The Addition of " + a + " and " + b + " is: " + (a + b));
+    break;
+  case 2: // Subtraction
+    console.log("The Subtraction of " + a + " and " + b + " is: " + (a - b));
+    break;
+  case 3: // Multiplication
+    console.log("The Multiplication of " + a + " and " + b + " is: " + (a * b));
+    break;
+  case 4: // Division
+    console.log("The Division of " + a + " and " + b + " is: " + (a / b));
+    break;
+  default:
+    console.log("Invalid choice");
+}
+
+    </script>
+</body>
+</html>

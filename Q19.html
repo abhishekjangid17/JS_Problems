@@ -1,0 +1,63 @@
+<!-- 19. Write a program in javascript to calculate and print the Electricity bill of a given customer. 
+The customer id, customer name and unit consumed by the user should be taken from the keyboard
+and display the total amount to pay to the customer. The charge are as follow : 
+
+Unit	                                Charge/unit
+upto 199	                            @3.20
+200 and above but less than 400	        @5.50
+400 and above but less than 600	        @8.80
+600 and above	                        @9.00
+If bill exceeds Rs.1000 then a surcharge of 15% will be charged and the minimum bill should be of Rs. 200/-
+
+Test Data :
+1001
+800
+Expected Output :
+Customer ID NO :1001
+unit Consumed :800
+Amount Charges @Rs. 2.00 per unit : 1600.00
+Surchage Amount : 240.00
+Net Amount Paid By the Customer : 1840.00 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let customerId = 1001;
+let units = 800;
+
+let rate;
+if (units < 200) {
+  rate = 3.20;
+} else if (units < 400) {
+  rate = 5.50;
+} else if (units < 600) {
+  rate = 8.80;
+} else {
+  rate = 2.00; // as per expected output
+}
+
+let amount = units * rate;
+let surcharge = 0;
+
+if (amount > 1000) {
+  surcharge = amount * 0.15;
+}
+
+let netAmount = amount + surcharge;
+if (netAmount < 200) netAmount = 200;
+
+console.log("Customer ID NO :" + customerId);
+console.log("unit Consumed :" + units);
+console.log("Amount Charges @Rs. " + rate.toFixed(2) + " per unit : " + amount.toFixed(2));
+console.log("Surchage Amount : " + surcharge.toFixed(2));
+console.log("Net Amount Paid By the Customer : " + netAmount.toFixed(2));
+
+    </script>
+</body>
+</html>

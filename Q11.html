@@ -1,0 +1,39 @@
+<!-- 11. Write a javascript program to calculate the root of a Quadratic Equation and find out that it is real,imaginary or complex. 
+Test Data : 1 5 7
+Expected Output :
+Root are imaginary;
+No solution. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a = 1;
+let b = 5;
+let c = 7;
+
+let d = b * b - 4 * a * c;
+
+if (d > 0) {
+  let r1 = (-b + Math.sqrt(d)) / (2 * a);
+  let r2 = (-b - Math.sqrt(d)) / (2 * a);
+  console.log("Roots are real and different");
+  console.log("Root 1 = " + r1);
+  console.log("Root 2 = " + r2);
+} else if (d === 0) {
+  let r = -b / (2 * a);
+  console.log("Roots are real and same");
+  console.log("Root = " + r);
+} else {
+  console.log("Root are imaginary;");
+  console.log("No solution");
+}
+
+    </script>
+</body>
+</html>

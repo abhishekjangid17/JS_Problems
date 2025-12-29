@@ -1,0 +1,28 @@
+<!-- 15. Write a javascript program to check whether a triangle can be formed by the given value for the angles. 
+Test Data :
+40 55 65
+Expected Output :
+The triangle is not valid. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a = 40;
+let b = 55;
+let c = 65;
+
+if (a + b + c === 180 && a > 0 && b > 0 && c > 0) {
+  console.log("The triangle is valid");
+} else {
+  console.log("The triangle is not valid");
+}
+
+    </script>
+</body>
+</html>

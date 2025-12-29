@@ -1,0 +1,52 @@
+<!-- 12. Write a javascript program to read roll no and marks of three subjects and calculate the total, percentage and division. 
+Test Data :
+Input the Roll Number of the student :784
+Input the marks of Physics, Chemistry and Computer Application : 70 80 90
+Expected Output :
+Roll No : 784
+Marks in Physics : 70
+Marks in Chemistry : 80
+Marks in Computer Application : 90
+Total Marks = 240
+Percentage = 80.00
+Division = First -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let rollNo = 784;
+let physics = 70;
+let chemistry = 80;
+let computer = 90;
+
+let total = physics + chemistry + computer;
+let percentage = (total / 300) * 100;
+
+let division;
+if (percentage >= 60) {
+  division = "First";
+} else if (percentage >= 45) {
+  division = "Second";
+} else if (percentage >= 33) {
+  division = "Third";
+} else {
+  division = "Fail";
+}
+
+console.log("Roll No : " + rollNo);
+console.log("Marks in Physics : " + physics);
+console.log("Marks in Chemistry : " + chemistry);
+console.log("Marks in Computer Application : " + computer);
+console.log("Total Marks = " + total);
+console.log("Percentage = " + percentage.toFixed(2));
+console.log("Division = " + division);
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!-- 
+14. Write a javascript program to check whether a triangle is Equilateral, Isosceles or Scalene. 
+Test Data :
+50 50 60
+Expected Output :
+This is an isosceles triangle. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a = 50;
+let b = 50;
+let c = 60;
+
+if (a === b && b === c) {
+  console.log("This is an equilateral triangle");
+} else if (a === b || b === c || a === c) {
+  console.log("This is an isosceles triangle");
+} else {
+  console.log("This is a scalene triangle");
+}
+
+    </script>
+</body>
+</html>
